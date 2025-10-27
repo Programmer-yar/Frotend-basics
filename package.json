@@ -1,0 +1,15 @@
+{
+  "name": "react_todo",
+  "version": "1.0.0",
+  "description": "Learn npm and react for frontend applications",
+  "license": "ISC",
+  "author": "Ahmad Yar",
+  "type": "commonjs",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "moment": "^2.30.1"
+  }
+}
