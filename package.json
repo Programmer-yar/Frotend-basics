@@ -5,9 +5,10 @@
   "license": "ISC",
   "author": "Ahmad Yar",
   "type": "module",
-  "main": "index.js",
+  "main": "./src/index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "build": "webpack"
   },
   "dependencies": {
     "moment": "^2.30.1"

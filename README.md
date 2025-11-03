@@ -27,9 +27,15 @@
 - Bundles all your JS (and assets like CSS/images) into one optimized file for the browser.
 - `require` statement will throw an error because the browser has no access to the file system
 - We need module bundler to scan through all `require` statements and replace them with actual contents of each required file
-- _Webpack_ is the most popular module bundler for JS
-  - It can be installed as npm package
-  - we also need the webpack cli
-  - Install both of these as development dependancy `npm install --save-dev webpack webpack-cli`
+
+### Webpack
+
+- It can be installed as npm package
+- we also need the webpack cli
+- Install both of these as development dependancy `npm install --save-dev webpack webpack-cli`
 - Use `Webpack` from cli to find all `require` statements and collect the required file contents to `dist/main.js`
   - `./node_modules/.bin/webpack index.js --mode=development`
+
+### Vite
+
+- _Vite_ is most popular module bundler these days
