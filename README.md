@@ -1,4 +1,4 @@
-# React & npm
+# FE project setup basics
 
 ## NPM (Node Package Manager just like pip in python)
 
